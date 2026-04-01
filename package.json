@@ -1,0 +1,17 @@
+{
+  "name": "souaredaouda_2517051_apiproduits",
+  "version": "1.0.0",
+  "description": "Gestion de produits",
+  "license": "ISC",
+  "author": "Daouda Souare",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "mysql2": "^3.20.0",
+    "node": ">=18"
+  }
+}
